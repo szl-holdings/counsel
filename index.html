@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-szl-holo-space-v2="counsel">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -21,6 +21,7 @@
     .danger { color: var(--danger); }
     a { color: var(--accent); }
   </style>
+  <link rel="stylesheet" href="./szl-holo-v2.css" data-szl-holo-space-asset="style-v2" />
 </head>
 <body>
   <header>
@@ -73,5 +74,6 @@
       $("brief-out").textContent = JSON.stringify(await r.json(), null, 2);
     };
   </script>
+  <script src="./szl-holo-v2.js" defer data-szl-holo-space-asset="script-v2"></script>
 </body>
 </html>
