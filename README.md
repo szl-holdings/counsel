@@ -13,6 +13,10 @@ short_description: Legal Matter Command. SHA3 receipts. Λ = Conjecture 1.
 # Ayllu Counsel — Legal Matter Command
 
 
+## Scope and data boundary
+
+This repository is a generated thin adapter for Counsel Assurance product logic. It is informational only and does not constitute legal advice. A non-clinical designation, patient-data rules, PHI rules, and synthetic-only constraints are not stated and are UNKNOWN.
+
 ## Packet 8 source pin
 
 Counsel Assurance product logic lives in canonical [`szl-holdings/a11oy/verticals/counsel`](https://github.com/szl-holdings/a11oy/tree/main/verticals/counsel).
@@ -50,3 +54,14 @@ Informational only. Does not constitute legal advice.
 ## Governance provenance
 
 Governed asset of the SZLHOLDINGS estate (szl governance program, measured-truth doctrine); provenance receipts are published under github.com/szl-holdings governance repositories.
+
+
+
+## What this is NOT
+
+- It does not constitute legal advice.
+- Models, formulas, and market signals have no formula authority and never authorize actions.
+- Λ uniqueness is Conjecture 1, never a theorem.
+- Federal Register and CourtListener access fails closed as UNAVAILABLE.
+- The Allodial composite is experimental and MODELED, not locked-8.
+- Receipts are UNSIGNED-honest, with energy null and SLSA L1.

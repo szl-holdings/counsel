@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "counsel"
+abstract: "Superseded duplicate of szl-holdings/ayllu; read-only hologram copy. Was mislabeled ARCHIVED while live; archive pending owner approval."
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/counsel"
+license: Apache-2.0
