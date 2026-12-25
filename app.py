@@ -27,6 +27,10 @@ DISCLAIMER = (
     "No attorney-client relationship. Λ = Conjecture 1. SLSA L1. UNSIGNED-honest."
 )
 HTML = Path(__file__).with_name("index.html")
+STATIC_ASSETS = {
+    "/szl-space-hologram.css": (HTML.with_name("szl-space-hologram.css"), "text/css; charset=utf-8"),
+    "/szl-space-hologram.js": (HTML.with_name("szl-space-hologram.js"), "text/javascript; charset=utf-8"),
+}
 PREV = {"hash": GENESIS}
 
 
@@ -124,6 +128,15 @@ class Handler(BaseHTTPRequestHandler):
         if path in ("/", "/index.html"):
             html = HTML.read_bytes() if HTML.exists() else b"<h1>Counsel</h1>"
             self._send(200, html, "text/html; charset=utf-8")
+            return
+        if path in STATIC_ASSETS:
+            asset, content_type = STATIC_ASSETS[path]
+            try:
+                body = asset.read_bytes()
+            except FileNotFoundError:
+                self._send(404, b'{"error":"not found"}', "application/json")
+                return
+            self._send(200, body, content_type)
             return
         if path in ("/health", "/healthz"):
             self._send(
